@@ -1,4 +1,4 @@
-# Real-Time AI Hand Gesture Controlled IoT Car (ESP32 Wi-Fi & PySide6 Edition)
+# Real-Time AI Hand Gesture Controlled IoT Car (ESP32 Wi-Fi)
 
 An end-to-end, ultra-low latency, real-time AI hand gesture-controlled IoT car software built with Python 3, PySide6 (Qt6), OpenCV, MediaPipe, WebSockets, and modular ESP32 C++ firmware.
 
